@@ -2,6 +2,19 @@
 
 Every design decision is recorded here with its reason. Newest on top.
 
+## D-0011: CI workflow is ready but not pushed yet
+
+Date: 2026-12-21. Status: blocked, not a design choice.
+
+The GitHub token given for this project has `repo` scope but no `workflow`
+scope. GitHub rejects a push that adds `.github/workflows/ci.yml` with that
+token. The workflow file is complete in the working folder (tests on Linux,
+macOS and Windows with gcc and clang; strict type check; repository lint;
+gitleaks secret scan; dependency review). It is not in the repository yet.
+Until it is pushed with a token that has `workflow` scope (or pasted in the
+GitHub web editor), GitHub Actions does not run. All other checks were run
+locally on Linux with gcc 13.3 and Node 24.22 and passed.
+
 ## D-0010: Error code split between E0301 and E0307
 
 Date: 2026-12-21. Status: accepted.
