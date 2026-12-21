@@ -13,7 +13,7 @@ Status: `[ ]` open, `[x]` done, `[~]` in progress, `[!]` blocked.
 - [x] CI: build and test on Linux, macOS, Windows; lint
 - [x] CI secret scan (gitleaks) and dependency review workflow
 - [!] Push `.github/workflows/ci.yml` to GitHub: BLOCKED because the given token has no `workflow` scope. The file is ready in the working folder. Fix: push it with a token that has `workflow` scope, or paste it in the GitHub web editor.
-- [ ] Enable secret scanning, push protection and Dependabot alerts in repo settings
+- [x] Enable secret scanning, push protection and Dependabot alerts in repo settings (done through the API on 2026-12-21)
 - [x] First pull request
 
 ## Phase 1: Lexer, parser, type checker, first compiler
