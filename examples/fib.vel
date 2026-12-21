@@ -1,0 +1,13 @@
+// Fibonacci numbers: recursion and inference.
+// The return type of `fib` is declared here; remove `-> Int` and it still works.
+
+fn fib(n: Int) -> Int {
+    if n < 2 {
+        return n
+    }
+    return fib(n - 1) + fib(n - 2)
+}
+
+fn main() {
+    print(fib(10))
+}
