@@ -1,0 +1,4 @@
+// The first Velith program.
+fn main() {
+    print("Hello, Velith!")
+}

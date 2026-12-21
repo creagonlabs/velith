@@ -1,0 +1,15 @@
+// Factorial with a loop, a `var` and assignments.
+
+fn factorial(n: Int) -> Int {
+    var result = 1
+    var i = 2
+    while i <= n {
+        result = result * i
+        i = i + 1
+    }
+    return result
+}
+
+fn main() {
+    print(factorial(10))
+}

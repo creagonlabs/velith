@@ -1,0 +1,12 @@
+// Sum of 1/n^2 for n = 1..1000, times 6, approaches pi^2.
+fn main() {
+    var sum: Float = 0.0
+    var x = 1.0
+    var n = 1
+    while n <= 1000 {
+        sum = sum + 1.0 / (x * x)
+        x = x + 1.0
+        n = n + 1
+    }
+    print(6.0 * sum)
+}
