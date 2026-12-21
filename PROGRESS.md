@@ -24,7 +24,12 @@ Phase 1 continues with structs, enums, lists and generics.
   dependency review) and `scripts/lint_repo.mjs`. BLOCKED: `.github/workflows/ci.yml`
   is in the working folder but not pushed, because the given token has no
   `workflow` scope. Until it is pushed, GitHub CI does not run.
-- First pull request merged; v0.1.0 tagged and released.
+- Secret scanning, push protection, Dependabot alerts and security updates
+  enabled in repo settings.
+- First pull request merged (#1); v0.1.0 tagged and released with notes and a
+  `SHA256SUMS` asset: https://github.com/creagonlabs/velith/releases/tag/v0.1.0
+  Source archives v0.1.0: tar.gz sha256 dcf6ae992c1cf5f33834baabb076f58ef94eac90c216dcbbc635589b9ca0103a,
+  zip sha256 fdbcf7248dd7a66d67c16eba4ac6b65c3c66e7928c93c9c87364ae45ab502a72.
 
 ## Next steps (exact)
 
